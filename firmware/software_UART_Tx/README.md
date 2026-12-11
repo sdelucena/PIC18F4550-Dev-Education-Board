@@ -52,4 +52,4 @@ The Arduino Nano Serial Monitor repeatedly displays:
 
 ## Test Documentation
 
-See [`documentation/LV62_Software_UART_Tx_Test_v1.0.pdf`](documentation/LV62_Software_UART_Tx_Test_v1.0.pdf) for the connection diagram, Arduino receiver sketch, and experimental results.
+See [`LV62_Software_UART_Tx_Test_v1.0.pdf`](LV62_Software_UART_Tx_Test_v1.0.pdf) for the connection diagram, Arduino receiver sketch, and experimental results.
