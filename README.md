@@ -43,6 +43,7 @@ The following examples demonstrate the LV62 board's peripherals and user interfa
 - [4x16 Text-Mode GLCD (ST7920)](firmware/4x16_text_mode_glcd/) — Demonstrates 4-line × 16-character text output on an ST7920 display.
 - [CCP1 PWM LED Control](firmware/ccp1_pwm_led_control/) — Demonstrates CCP1 PWM generation on RC2, duty-cycle control, and the LV62 on-board LED indicator.
 - [Software UART Transmission](https://github.com/sdelucena/PIC18F4550-Dev-Education-Board/blob/main/firmware/software_UART_Tx/README.md) — demonstrates software UART transmission at 9600 baud, 8N1, using an Arduino Nano as receiver.
+- [Software UART Reception](https://github.com/sdelucena/PIC18F4550-Dev-Education-Board/blob/main/firmware/software_UART_Rx/README.md) — demonstrates software UART reception at 9600 baud, 8N1, using INT1 and an ST7920 GLCD.
 
 Each example is a self-contained MPLAB X / XC8 project and is intended to demonstrate one hardware function of the LV62 board.
 
